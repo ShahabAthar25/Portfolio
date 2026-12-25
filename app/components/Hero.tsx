@@ -9,7 +9,7 @@ export default function Hero() {
       <div className="max-w-6xl mx-auto px-6 w-full flex-1 flex flex-col justify-center pb-16">
         <div className="mb-6">
           <p className="text-xs uppercase tracking-widest text-foreground mb-8 flex flex-wrap items-center gap-3 font-mono">
-            <span>Shahab Athar</span>
+            <span>Rai Shahab Athar</span>
             <span className="text-border">—</span>
             <span>Automation Engineer</span>
             <span className="text-border hidden sm:inline">—</span>

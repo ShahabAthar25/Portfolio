@@ -28,7 +28,7 @@ export default function Projects() {
       {/* View all link */}
       <div className="border-t border-border max-w-6xl mx-auto px-6 py-7 flex items-center justify-between">
         <span className="text-xs text-muted-foreground font-mono">
-          {FEATURED_PROJECTS.length} projects
+          {PROJECTS.length} projects
         </span>
         <Link
           href="/projects"

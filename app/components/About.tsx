@@ -68,7 +68,7 @@ export default function About() {
             </h2>
             <div className="space-y-4 text-foreground leading-relaxed text-[0.9375rem]">
               <p>
-                I&apos;m Shahab Athar. Fullstack developer, and an automation
+                I&apos;m Rai Shahab Athar. Fullstack developer, and an automation
                 engineer, always the person in the room asking &ldquo;but how
                 does it feel to use?&rdquo; I&apos;ve been building projects for
                 the web for 8 years and automation 3+ years.

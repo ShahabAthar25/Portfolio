@@ -39,7 +39,7 @@ export default function AllProjects() {
           <Link
             href="/"
             className="text-sm font-semibold hover:text-accent transition-colors font-display">
-            Shahab
+            Rai Shahab Athar
           </Link>
         </div>
       </header>

@@ -24,7 +24,7 @@ export default function Navbar() {
           onClick={() => scrollTo("hero")}
           className="text-md font-semibold tracking-tight hover:text-accent transition-colors font-display"
         >
-          Shahab Athar
+          Rai Shahab Athar
         </button>
         <div className="flex items-center gap-8">
           <nav className="hidden md:flex items-center gap-7">
