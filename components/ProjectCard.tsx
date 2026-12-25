@@ -9,14 +9,16 @@ import Link from "next/link";
 export default function ProjectCard({
   project,
   size = "normal",
+  from,
 }: {
   project: Project;
   size?: "hero" | "normal";
+  from?: "home" | "projects";
 }) {
   const [hovered, setHovered] = useState(false);
 
   return (
-    <Link href={`/projects/${project.slug}`}>
+    <Link href={`/projects/${project.slug}${from ? `?from=${from}` : ""}`}>
       <div className="relative overflow-hidden cursor-pointer border border-border min-h-96" style={{
         height: size === "hero"
           ? "clamp(320px, 58vh, 520px)" : "clamp(240px, 42vh, 400px)",

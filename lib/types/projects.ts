@@ -14,6 +14,7 @@ export type Feature = {
 export type Project = {
   name: string;
   slug: string;
+  featured: boolean;
   category: string;
   year: string;
   desc: string;

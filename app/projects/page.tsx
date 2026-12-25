@@ -119,7 +119,7 @@ export default function AllProjects() {
 
         {/* Grid */}
         <div className="mt-10">
-          <ProjectsGrid projects={filtered} />
+          <ProjectsGrid projects={filtered} from="projects" />
         </div>
       </div>
 

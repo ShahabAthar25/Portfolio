@@ -5,9 +5,11 @@ import { Project } from "@/lib/types/projects";
 export default function ProjectsGrid({
   projects,
   className,
+  from,
 }: {
   projects: Project[];
   className?: string;
+  from?: "home" | "projects";
 }) {
   const n = projects.length;
 
@@ -35,7 +37,7 @@ export default function ProjectsGrid({
 
         return (
           <div key={index} className={isFullWidth ? "md:col-span-2" : ""}>
-            <ProjectCard project={project} size={isHero ? "hero" : "normal"} />
+            <ProjectCard project={project} size={isHero ? "hero" : "normal"} from={from} />
           </div>
         );
       })}

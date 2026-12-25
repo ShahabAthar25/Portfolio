@@ -12,10 +12,12 @@ import ProjectCarousel from "./components/ProjectCarousel";
 
 interface PageProps {
   params: Promise<{ slug: string }>;
+  searchParams: Promise<{ from?: string }>;
 }
 
-export default async function ProjectPage({ params }: PageProps) {
+export default async function ProjectPage({ params, searchParams }: PageProps) {
   const { slug } = await params;
+  const { from } = await searchParams;
 
   const projects = projectsData as Project[];
   const currentIndex = projects.findIndex((p) => p.slug === slug);
@@ -25,6 +27,9 @@ export default async function ProjectPage({ params }: PageProps) {
   }
 
   const project = projects[currentIndex];
+
+  const backHref = from === "projects" ? "/projects" : "/#work";
+  const fromQuery = from ? `?from=${encodeURIComponent(from)}` : "";
 
   // Really have to fix my linter conflict one of these days
   const prevProject =
@@ -38,19 +43,19 @@ export default async function ProjectPage({ params }: PageProps) {
       {/* Top bar */}
       <div className="fixed top-0 left-0 right-0 z-50 bg-background/96 backdrop-blur-sm border-b border-border">
         <div className="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
-          <Link href="/#work"
+          <Link href={backHref}
             className="flex items-center gap-2 text-sm text-foreground hover:text-foreground transition-colors group font-mono">
             <ArrowLeft className="w-3.5 h-3.5 group-hover:-translate-x-0.5 transition-transform" />
-            Home
+            Back
           </Link>
           <div className="flex items-center gap-4">
-            <Link href={`/projects/${prevProject.slug}`}
+            <Link href={`/projects/${prevProject.slug}${fromQuery}`}
               className="text-xs text-foreground hover:text-foreground transition-colors flex items-center gap-1.5 font-mono">
               <ArrowLeft className="w-3 h-3" />
               {prevProject.name}
             </Link>
             <span className="text-border text-xs">·</span>
-            <Link href={`/projects/${nextProject.slug}`}
+            <Link href={`/projects/${nextProject.slug}${fromQuery}`}
               className="text-xs text-foreground hover:text-foreground transition-colors flex items-center gap-1.5 font-mono">
               {nextProject.name}
               <ArrowRight className="w-3 h-3" />
@@ -177,7 +182,7 @@ export default async function ProjectPage({ params }: PageProps) {
       </div>
 
       {/* Next project */}
-      <Link href={`/projects/${nextProject.slug}`}>
+      <Link href={`/projects/${nextProject.slug}${fromQuery}`}>
         <div className="border-t border-border">
           <button className="w-full group text-left">
             <div className="max-w-6xl mx-auto px-6 py-16 flex items-center justify-between">

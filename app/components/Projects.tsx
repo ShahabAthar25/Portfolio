@@ -7,6 +7,8 @@ import PROJECTS from "@/data/projects.json";
 
 import { Project } from "@/lib/types/projects";
 
+const FEATURED_PROJECTS = (PROJECTS as Project[]).filter((p) => p.featured);
+
 export default function Projects() {
   return (
     <div className="my-10 px-6 py-24" id="work">
@@ -21,12 +23,12 @@ export default function Projects() {
         </h1>
       </div>
 
-      <ProjectsGrid projects={PROJECTS as Project[]} className="mt-10" />
+      <ProjectsGrid projects={FEATURED_PROJECTS} className="mt-10" from="home" />
 
       {/* View all link */}
       <div className="border-t border-border max-w-6xl mx-auto px-6 py-7 flex items-center justify-between">
         <span className="text-xs text-muted-foreground font-mono">
-          {PROJECTS.length} projects
+          {FEATURED_PROJECTS.length} projects
         </span>
         <Link
           href="/projects"

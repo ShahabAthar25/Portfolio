@@ -2,6 +2,7 @@
   {
     "name": "Automated Lead Generation",
     "slug": "automated-lead-generation",
+    "featured": true,
     "category": "Automation",
     "year": "2026",
     "duration": "2 weeks",
@@ -121,6 +122,7 @@
   {
     "name": "CRSOM",
     "slug": "crsom",
+    "featured": true,
     "category": "Full-stack Development",
     "year": "2025",
     "duration": "7 days",
@@ -233,6 +235,7 @@
   {
     "name": "Twitter REST API",
     "slug": "twitter-rest-api",
+    "featured": true,
     "category": "Backend Development",
     "year": "2026",
     "duration": "3 weeks",
@@ -364,6 +367,7 @@
   {
     "name": "Dotfiles",
     "slug": "dotfiles",
+    "featured": false,
     "category": "Linux",
     "year": "2026",
     "duration": "Ongoing",
@@ -498,6 +502,7 @@
   {
     "name": "Phalanx",
     "slug": "phalanx",
+    "featured": true,
     "category": "Language Development",
     "year": "2026",
     "duration": "Ongoing",
