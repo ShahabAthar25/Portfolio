@@ -9,8 +9,9 @@ import PROJECTS from "@/data/projects.json"
 import ProjectsGrid from "@/components/ProjectsGrid";
 import { Project } from "@/lib/types/projects";
 
-const ALL_CATEGORIES = ["All", ...Array.from(new Set(PROJECTS.flatMap((p) => p.tags)))];
+const CATEGORIES = ["Automation", "AI", "Webdev", "Backend", "Linux", "Programming Language"];
 const ALL_PROJECTS = PROJECTS as Project[] // Resolves type error
+const ALL_CATEGORIES = ["All", ...CATEGORIES.filter((cat) => ALL_PROJECTS.some((p) => p.tags.includes(cat)))];
 
 export default function AllProjects() {
   const [activeFilter, setActiveFilter] = useState("All");

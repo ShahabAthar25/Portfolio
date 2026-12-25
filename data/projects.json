@@ -117,13 +117,13 @@
         "detail": "The system can react to provider failures, rate limits, and network issues by switching to another available inference backend instead of allowing a single provider failure to stop the entire pipeline."
       }
     ],
-    "tags": ["Automation", "LLM", "Reddit"]
+    "tags": ["Automation", "AI"]
   },
   {
     "name": "CRSOM",
     "slug": "crsom",
     "featured": true,
-    "category": "Full-stack Development",
+    "category": "Webdev",
     "year": "2025",
     "duration": "7 days",
     "desc": "The first digital solution for BZU's CRSOM event, built around a complex registration system, tournament-specific rules, and automated data handling.",
@@ -230,13 +230,13 @@
         "detail": "I built a custom error parser that converts backend and Joi validation errors into readable messages, including correctly identifying which student or mentor field needs attention."
       }
     ],
-    "tags": ["Web Development"]
+    "tags": ["Webdev", "Backend"]
   },
   {
     "name": "Twitter REST API",
     "slug": "twitter-rest-api",
     "featured": true,
-    "category": "Backend Development",
+    "category": "Backend",
     "year": "2026",
     "duration": "3 weeks",
     "desc": "Twitter-like REST API focused on scalable backend architecture, asynchronous background processing, and fast data access through Redis caching.",
@@ -362,7 +362,7 @@
         "detail": "Users can create, retrieve, update, and delete lists through dedicated API endpoints, with the architecture leaving room for managing list membership separately."
       }
     ],
-    "tags": ["Backend", "REST API"]
+    "tags": ["Backend"]
   },
   {
     "name": "Dotfiles",
@@ -497,13 +497,13 @@
         "detail": "Custom userChrome.css and userContent.css configurations control the browser's interface and page presentation, keeping Firefox visually consistent with the rest of the desktop."
       }
     ],
-    "tags": ["Linux", "Arch Linux", "Dotfiles"]
+    "tags": ["Linux"]
   },
   {
     "name": "Phalanx",
     "slug": "phalanx",
     "featured": true,
-    "category": "Language Development",
+    "category": "Programming Language",
     "year": "2026",
     "duration": "Ongoing",
     "desc": "A quantitative domain-specific language built with Python and Polars, featuring a custom Pratt parser, tree-walk interpreter, and vector-based calculations for rapid strategy prototyping.",
@@ -620,6 +620,6 @@
         "highlight": false
       }
     ],
-    "tags": ["Language Development", "Quantitative Finance", "Interpreters"]
+    "tags": ["Programming Language"]
   }
 ]

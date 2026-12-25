@@ -33,7 +33,7 @@ export default function ProjectsGrid({
 
         // Item 0 is hero (span 2), items 1 & 2 are half-width (span 1), item 3 is full-width (span 2)
         const isHero = positionInPattern === 0;
-        const isFullWidth = positionInPattern === 0 || positionInPattern === 3;
+        const isFullWidth = n === 2 || positionInPattern === 0 || positionInPattern === 3;
 
         return (
           <div key={index} className={isFullWidth ? "md:col-span-2" : ""}>
