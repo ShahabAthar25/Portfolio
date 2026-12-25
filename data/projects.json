@@ -535,12 +535,12 @@
     "approach": "My main focus was the language architecture and separation of concerns. I built a generator-based lexer, a Pratt parser, and a tree-walk interpreter, keeping each stage independent. For data processing, I used Polars as the backend, allowing Phalanx to execute vector calculations through its Rust-based engine rather than handling every operation in Python. I also introduced custom datatypes such as assets and vectors, along with domain-specific functions like load_data and a custom match statement. The idea was to keep the language simple while making the underlying execution powerful.",
     "metrics": [
       {
-        "value": "3",
-        "label": "Core Language Stages",
-        "sub": "Generator lexer, Pratt parser, and tree-walk interpreter"
+        "value": "DSL",
+        "label": "Custom Quantitative Functions",
+        "sub": "Functions and statements specifically made for quatitative work"
       },
       {
-        "value": "Rust",
+        "value": "Polars",
         "label": "Calculation Backend",
         "sub": "Polars handles the underlying vector and data operations"
       },
