@@ -494,5 +494,127 @@
       }
     ],
     "tags": ["Linux", "Arch Linux", "Dotfiles"]
+  },
+  {
+    "name": "Phalanx",
+    "slug": "phalanx",
+    "category": "Language Development",
+    "year": "2026",
+    "duration": "Ongoing",
+    "desc": "A quantitative domain-specific language built with Python and Polars, featuring a custom Pratt parser, tree-walk interpreter, and vector-based calculations for rapid strategy prototyping.",
+    "role": "Language Developer",
+    "tech": ["Python", "Polars", "Pratt Parser", "Tree-Walk Interpreter", "Lexers", "OOP"],
+    "heroImage": "/assets/phalanx/parser.png",
+    "slides": [
+      {
+        "kind": "image",
+        "src": "/assets/phalanx/parser.png",
+        "tag": "Overview",
+        "caption": "Phalanx Language Overview"
+      },
+      {
+        "kind": "image",
+        "src": "/assets/phalanx/match.png",
+        "tag": "Syntax",
+        "caption": "Quantitative Strategy Written in Phalanx"
+      },
+      {
+        "kind": "image",
+        "src": "/assets/phalanx/output.png",
+        "tag": "Parser",
+        "caption": "Pratt Parser and Language Architecture"
+      },
+      {
+        "kind": "image",
+        "src": "/assets/phalanx/vectors.png",
+        "tag": "Execution",
+        "caption": "Vector Operations and Polars Backend"
+      }
+    ],
+    "challenge": "I wanted to build a language specifically for quantitative analysis and strategy testing. Most of the work involved designing the language itself. I needed a parser that could handle custom syntax, an interpreter to execute it, and a way to perform heavy calculations without building an entire data-processing engine from scratch. I also wanted the codebase to remain modular, so adding a new statement or function would not require changing unrelated components.",
+    "approach": "My main focus was the language architecture and separation of concerns. I built a generator-based lexer, a Pratt parser, and a tree-walk interpreter, keeping each stage independent. For data processing, I used Polars as the backend, allowing Phalanx to execute vector calculations through its Rust-based engine rather than handling every operation in Python. I also introduced custom datatypes such as assets and vectors, along with domain-specific functions like load_data and a custom match statement. The idea was to keep the language simple while making the underlying execution powerful.",
+    "metrics": [
+      {
+        "value": "3",
+        "label": "Core Language Stages",
+        "sub": "Generator lexer, Pratt parser, and tree-walk interpreter"
+      },
+      {
+        "value": "Rust",
+        "label": "Calculation Backend",
+        "sub": "Polars handles the underlying vector and data operations"
+      },
+      {
+        "value": "Vector",
+        "label": "Custom Datatype",
+        "sub": "Built on Polars Series for element-wise calculations"
+      }
+    ],
+    "process": [
+      {
+        "phase": "01",
+        "title": "Language Design",
+        "desc": "I started by defining what the language should actually do. Phalanx is a quantitative DSL, not a general-purpose language. Its purpose is to make loading market data, calculating indicators, and testing strategy conditions straightforward. I took inspiration from Pine Script's approach to strategy development, but wanted to go further and support testing entire portfolios rather than focusing only on individual chart-based strategies."
+      },
+      {
+        "phase": "02",
+        "title": "Lexer, Parser & Interpreter",
+        "desc": "I built the language around three separate components. The lexer uses generators to produce tokens incrementally, the Pratt parser handles expressions and operator precedence, and the tree-walk interpreter evaluates the resulting syntax tree. I kept the parser modular, with separate parsing logic for different language constructs. This makes adding new statements and expressions much easier. Separation of concerns was a major part of the design."
+      },
+      {
+        "phase": "03",
+        "title": "Engine & Custom Types",
+        "desc": "For the execution backend, I chose Polars instead of implementing my own data-processing engine. The custom vector datatype wraps Polars Series, allowing operations such as addition, subtraction, multiplication, and comparisons to work directly on entire datasets. I also added asset types, custom functions like load_data, and a match statement that evaluates conditions across vectors. This lets users express quantitative operations in just a few lines while Polars handles the heavy calculations."
+      }
+    ],
+    "outcome": "Phalanx is still an ongoing project, but the core language is working. I built the lexer, parser, interpreter, custom datatypes, and Polars integration from the ground up. More importantly, this project gave me practical experience with language design, OOP, Factory and Registry patterns, and keeping a codebase modular as it grows. I learned how much easier a system becomes to extend when each component has a clear responsibility. There is still a lot I want to add, especially around strategy and portfolio testing, but the foundation is in place.",
+    "features": [
+      {
+        "key": "pratt_parser",
+        "label": "Modular Pratt Parser",
+        "desc": "custom expression parser handling operator precedence and extensible syntax",
+        "highlight": true,
+        "detail": "Uses Pratt parsing to handle expressions and operator precedence. Parsing logic is organized into separate components, making it easier to register new parsing functions and introduce language constructs without rewriting the entire parser."
+      },
+      {
+        "key": "polars_backend",
+        "label": "Polars Execution Backend",
+        "desc": "delegates heavy data calculations to Polars and its Rust-based execution engine",
+        "highlight": true,
+        "detail": "Instead of implementing a separate calculation engine in Python, Phalanx delegates its underlying data operations to Polars. This allows vector calculations and data transformations to benefit from Polars' Rust implementation and optimized execution."
+      },
+      {
+        "key": "vector_datatype",
+        "label": "Custom Vector Datatype",
+        "desc": "Polars Series-backed datatype supporting element-wise calculations",
+        "highlight": true,
+        "detail": "Introduces a vector type built around Polars Series. Arithmetic and comparison operations work across entire vectors, allowing expressions such as (luck.high - luck.low) / luck.open to calculate results for a complete dataset without manually iterating over individual values."
+      },
+      {
+        "key": "match_statement",
+        "label": "Custom Vector Match Statement",
+        "desc": "condition-based vector classification using a compact match syntax",
+        "highlight": false
+      },
+      {
+        "key": "quant_functions",
+        "label": "Quantitative Built-in Functions",
+        "desc": "domain-specific functions for loading data and calculating common statistics",
+        "highlight": false
+      },
+      {
+        "key": "modular_architecture",
+        "label": "Separation of Concerns",
+        "desc": "independent lexer, parser, interpreter, and execution components",
+        "highlight": false
+      },
+      {
+        "key": "language_design_patterns",
+        "label": "Design Patterns",
+        "desc": "uses Factory and Registry patterns to organize language components",
+        "highlight": false
+      }
+    ],
+    "tags": ["Language Development", "Quantitative Finance", "Interpreters"]
   }
 ]

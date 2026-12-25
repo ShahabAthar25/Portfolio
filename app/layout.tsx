@@ -25,9 +25,9 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Shahab Athar - Automation Engineer | Web developer",
+  title: "Rai Shahab Athar - Automation Engineer | Web developer",
   description:
-    "Portfolio of Shahab Athar an automation engineer and a web develeper",
+    "Portfolio of Rai Shahab Athar an automation engineer and a web develeper",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
