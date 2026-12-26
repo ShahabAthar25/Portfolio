@@ -34,7 +34,7 @@ export default function AllProjects() {
             className="flex items-center gap-2 text-sm text-foreground hover:text-foreground transition-colors group font-mono"
           >
             <ArrowLeft className="w-3.5 h-3.5 group-hover:-translate-x-0.5 transition-transform" />
-            Back to portfolio
+            Back
           </Link>
           <Link
             href="/"
@@ -128,7 +128,7 @@ export default function AllProjects() {
         <div className="max-w-6xl mx-auto flex justify-between items-center text-xs text-foreground font-mono">
           <span>© 2026 Shahab Athar</span>
           <button className="hover:text-foreground transition-colors">
-            ← Back to portfolio
+            ← Back
           </button>
         </div>
       </footer>
