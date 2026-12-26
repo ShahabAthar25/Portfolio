@@ -27,12 +27,12 @@ export default function Projects() {
 
       {/* View all link */}
       <div className="border-t border-border max-w-6xl mx-auto px-6 py-7 flex items-center justify-between">
-        <span className="text-xs text-muted-foreground font-mono">
+        <span className="text-xs text-foreground font-mono">
           {PROJECTS.length} projects
         </span>
         <Link
           href="/projects"
-          className="flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground transition-colors group font-mono"
+          className="flex items-center gap-2 text-sm text-foreground hover:text-foreground transition-colors group font-mono"
         >
           View all projects
           <ArrowUpRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />

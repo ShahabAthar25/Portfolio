@@ -31,7 +31,7 @@ export default function AllProjects() {
         <div className="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
           <Link
             href="/"
-            className="flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground transition-colors group font-mono"
+            className="flex items-center gap-2 text-sm text-foreground hover:text-foreground transition-colors group font-mono"
           >
             <ArrowLeft className="w-3.5 h-3.5 group-hover:-translate-x-0.5 transition-transform" />
             Back to portfolio
@@ -49,7 +49,7 @@ export default function AllProjects() {
         <div className="max-w-6xl mx-auto px-6">
           <div className="flex items-end justify-between border-b border-border pb-10">
             <div>
-              <p className="text-xs uppercase tracking-widest text-muted-foreground mb-5 font-mono">
+              <p className="text-xs uppercase tracking-widest text-foreground mb-5 font-mono">
                 Portfolio · 2023–2024
               </p>
               <h1
@@ -76,7 +76,7 @@ export default function AllProjects() {
         {/* Filter bar */}
         <div className="border-b border-border sticky top-[57px] z-40 bg-background/96 backdrop-blur-sm">
           <div className="max-w-6xl mx-auto px-6 py-4 flex items-center gap-2 flex-wrap">
-            <span className="text-xs text-muted-foreground mr-1 shrink-0 font-mono">
+            <span className="text-xs text-foreground mr-1 shrink-0 font-mono">
               Filter:
             </span>
             {ALL_CATEGORIES.map((cat) => {
@@ -91,14 +91,14 @@ export default function AllProjects() {
                   className="flex items-center gap-2 px-3 py-1.5 text-xs transition-all duration-150 font-mono"
                   style={{
                     background: isActive ? "var(--accent)" : "transparent",
-                    color: isActive ? "var(--accent-foreground)" : "var(--muted-foreground)",
+                    color: isActive ? "var(--accent-foreground)" : "var(--foreground)",
                     border: `1px solid ${isActive ? "var(--accent)" : "var(--border)"}`,
                   }}
                   onMouseEnter={(e) => {
                     if (!isActive) (e.currentTarget as HTMLButtonElement).style.color = "var(--foreground)";
                   }}
                   onMouseLeave={(e) => {
-                    if (!isActive) (e.currentTarget as HTMLButtonElement).style.color = "var(--muted-foreground)";
+                    if (!isActive) (e.currentTarget as HTMLButtonElement).style.color = "var(--foreground)";
                   }}
                 >
                   {cat}
@@ -125,8 +125,8 @@ export default function AllProjects() {
       </div>
 
       <footer className="border-t border-border px-6 py-6">
-        <div className="max-w-6xl mx-auto flex justify-between items-center text-xs text-muted-foreground font-mono">
-          <span>© 2024 Ryo Tanaka</span>
+        <div className="max-w-6xl mx-auto flex justify-between items-center text-xs text-foreground font-mono">
+          <span>© 2026 Shahab Athar</span>
           <button className="hover:text-foreground transition-colors">
             ← Back to portfolio
           </button>
